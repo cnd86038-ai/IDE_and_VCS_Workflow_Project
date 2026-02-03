@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="IDE_and_VCS_Workflow_Project/IDE_and_VCS_Workflow_Project.vcxproj" />
+  <Project Path="IDE_and_VCS_Workflow_Project/IDE_and_VCS_Workflow_Project.vcxproj" Id="4cc3aa3e-0ab8-48e1-91c5-9507d48c010a" />
 </Solution>

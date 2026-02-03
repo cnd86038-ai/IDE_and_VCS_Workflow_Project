@@ -5,6 +5,6 @@
 using namespace std;
 
 int main() {
-	cout << "Hello, World!" << endl;
+	cout << "Hello, Cami!" << endl;
 	return 0;
 }
